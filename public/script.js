@@ -32,11 +32,18 @@ async function loadComments() {
 
   commentsList.innerHTML = "";
 
-  comments.forEach(comment => {
+  comments.reverse().forEach(comment => {
     const div = document.createElement("div");
-    div.innerHTML = `<strong>${comment.name}</strong>: ${comment.message}`;
+    div.classList.add("comment");
+
+    div.innerHTML = `
+      <strong>${comment.name}</strong>
+      <p>${comment.message}</p>
+    `;
+
     commentsList.appendChild(div);
   });
 }
+
 
 loadComments();

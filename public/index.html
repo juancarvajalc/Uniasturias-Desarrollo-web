@@ -7,32 +7,55 @@
 </head>
 <body>
 
-  <header>
-    <h1>El Mundo de las Motos</h1>
-    <p>Velocidad, diseño y adrenalina en dos ruedas.</p>
+  <!-- HERO -->
+  <header class="hero">
+    <h1>Pasión por las Motos</h1>
+    <p>Más que velocidad, es una forma de vida.</p>
   </header>
 
-  <section class="intro">
-    <h2>Sobre las motos</h2>
+  <!-- INTRODUCCIÓN -->
+  <section>
+    <h2>¿Por qué las motos generan tanta pasión?</h2>
     <p>
-      Las motos representan libertad y pasión. Desde las deportivas hasta las supermotard,
-      cada modelo tiene su estilo y personalidad.
+      Las motos representan libertad, adrenalina y estilo. 
+      No son solo un medio de transporte, sino una expresión 
+      de personalidad y carácter.
     </p>
+    <ul>
+      <li>🏍 Libertad en cada recorrido</li>
+      <li>🔥 Potencia e ingeniería</li>
+      <li>🌎 Cultura y comunidad</li>
+    </ul>
   </section>
 
-  <section class="gallery">
-    <h2>Galería</h2>
-    <img src="https://images.unsplash.com/photo-1518655048521-f130df041f66" alt="Moto deportiva">
-    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="Moto urbana">
+  <!-- GALERÍA -->
+  <section>
+    <h2>Tipos de motos</h2>
+    <div class="gallery">
+      <div class="card">
+        <img src="https://cdn.motor1.com/images/mgl/gZGoN/s3/2022-honda-crf1100l-africa-twin-adventure-sports---pearl-white-blue-red---king-of-the-mountain.jpg" alt="Moto multipropósito">
+        <p>Multipropósito</p>
+      </div>
+      <div class="card">
+        <img src="https://s7g10.scene7.com/is/image/ktm/GASGAS-motocross-mc-450f-action-image-1?$ogimage$" alt="Moto de motocross">
+        <p>Motocross</p>
+      </div>
+      <div class="card">
+        <img src="https://www.motociclismo.es/uploads/s1/94/01/59/1/79508-701-supermoto-2020_2_790x454.jpeg" alt="Moto supermotard">
+        <p>Supermotard</p>
+      </div>
+    </div>
   </section>
 
-  <section class="comments">
-    <h2>Deja tu comentario</h2>
+  <!-- COMUNIDAD -->
+  <section>
+    <h2>Comunidad Motera</h2>
+    <p>Comparte tu experiencia o tu moto favorita.</p>
 
     <form id="commentForm">
       <input type="text" id="name" placeholder="Tu nombre" required>
       <textarea id="message" placeholder="Tu comentario" required></textarea>
-      <button type="submit">Enviar</button>
+      <button type="submit">Enviar comentario</button>
     </form>
 
     <div id="commentsList"></div>

@@ -24,11 +24,12 @@ app.post("/api/comments", (req, res) => {
     return res.status(400).json({ error: "Todos los campos son obligatorios" });
   }
 
-  const newComment = {
-    id: Date.now(),
-    name,
-    message
-  };
+const newComment = {
+  id: Date.now(),
+  name,
+  message,
+  date: new Date().toLocaleString()
+};
 
   comments.push(newComment);
   res.json(newComment);
